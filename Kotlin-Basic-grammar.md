@@ -1,9 +1,9 @@
 
 * 변수
-[Java] String name = "abc";		->	[Kotlin] val name = "abc"
+  [Java] String name = "abc";		->	[Kotlin] val name = "abc"
 
 * 객체생성
-[Java] Person person = new Person	->	[Kotlin] val person = Person(name)
+  [Java] Person person = new Person	->	[Kotlin] val person = Person(name)
 
 * Null 허용/비 허용
   1. Null 허용
