@@ -1,5 +1,6 @@
 
 * 변수
+  
   [Java] String name = "abc";		->	[Kotlin] val name = "abc"
 
 * 객체생성
